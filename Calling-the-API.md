@@ -7,8 +7,9 @@ Lets call this IP as 'host_ip' from now on.
 
 # Calling API
 Every API call must be a **HTTP POST** request and  **enctype="multipart/form-data"** to allow uploading of image via a multipart request. Multipart requests help in avoiding overwhelming the server as well as the source and are bandwidth friendly. Following link may be a useful resource for making a multipart request in Android:
-<https://www.androidlearning.in/multipart-request-using-android-volley/>. 
-The form of the response is given in the next section.
+<https://www.androidlearning.in/multipart-request-using-android-volley/>. t
+An HTTP request with method type GET will return the HTML response (instead of JSON) rendering the browsable interface of the API. Browsable interface is for easy testing purposes only!
+The form of the response to the HTTP POST request is given in the next page of documentation.
 
 # Nomenclature of API calls
 This API supports different modes having different parameters. These parameters are specified in the URL itself via clean url naming. Every API call url must be of the following form: 
