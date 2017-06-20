@@ -1,0 +1,1 @@
+A HTTP POST request to any of the api call-urls returns a [JSON](http://jsonapi.org/) response. 
