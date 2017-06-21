@@ -3,5 +3,5 @@ This wiki explains how to **consume** the card OCR API developed at Prakshep and
 
 This project intends to develop an API which automatically extracts the information out of a picture of an government provided identity card. Currently only PAN and AADHAAR are supported (Extension to other cards is a trivial task and can be integrated on-demand). Following doc pages will get you started on consuming the API:
 
-* [Consuming the API](https://github.com/shariqfarooq123/prakshep/wiki/Calling-the-API)
+* [Calling the API](https://github.com/shariqfarooq123/prakshep/wiki/Calling-the-API)
 * [Response format](https://github.com/shariqfarooq123/prakshep/wiki/Response-format)
