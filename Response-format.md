@@ -42,21 +42,23 @@ THe extracted data in Aadhaar is of the form:
 }
 ```
 
-# Example responses
+# Example response
 Suppose we POSTed an image of pan card (in any mode), we will get the response similar in structure to following:
-
+```
 {
 'message':'success',
 'raw':{
         'name':'Mr XYZ',
         'parent':'Mr Foo @'
         'dob':'1  01/11/1995',
-        'uid':'ABCDEFGH89 \u2018'
+        'pan':'ABCDEFGH89 \u2018'
        }
 'filtered':{
         'name':'Mr XYZ',
         'parent':'Mr Foo'
         'dob':'01/11/1995',
-        'uid':'ABCDEFGH89'
+        'pan':'ABCDEFGH89'
        }
 }
+```
+Note: In the above response, JSON-field 'raw' has unfiltered information and contains unexpected characters like '@' here in 'parent' field. Note how this is corrected in 'filtered' JSON-field.
