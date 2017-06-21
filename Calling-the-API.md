@@ -1,7 +1,9 @@
 # API Host
 The API is hosted at following IP: 
 
-Host IP: 54.169.130.204 
+Host IP: 54.169.130.204:8888 
+
+(here 8888 is the port number)
 
 Lets call this IP as 'host_ip' from now on.
 
