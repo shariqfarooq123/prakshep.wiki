@@ -1,9 +1,5 @@
 # API Host
-The API is hosted at following IP: 
-
-Host IP: 54.169.130.204:8888 
-
-(here 8888 is the port number)
+Please get the API host IP address from Prakshep or contact <shariq@prakshep.in>
 
 Lets call this IP as 'host_ip' from now on.
 
