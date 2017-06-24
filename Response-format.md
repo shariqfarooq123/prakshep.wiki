@@ -4,7 +4,27 @@ A HTTP POST request to any of the api call-urls returns a [JSON](http://jsonapi.
 The JSON response to the aadhaar and pan APIs are different and are described in following sections:
 
 # Aadhaar Response
-Incomplete documentation.. Still in development !
+The format of response to Aadhaar API is similar to following:
+```
+{
+  "parentage": "S/O Father's name here", 
+  "city": "Srinagar", 
+  "uid": "xxxxxxxxxxxx", 
+  "pin": "190015", 
+  "dob": "xxxx-xx-xx", 
+  "gender": "M", 
+  "h.no.": "H no 94 C", 
+  "yob": "xxxx", 
+  "state": "Jammu and Kashmir", 
+  "district": "Srinagar", 
+  "location": "Budshah Nagar Natipora", 
+  "message": "success", 
+  "name": "Aadhaar holder's name"
+}
+```
+# PAN response
+The response PAN API is similar to following:
+
 ```
 {
 'message':<status or error message here>,
@@ -24,26 +44,14 @@ Using this JSON-field as the source of extracted data is recommended in most sit
  
 
 # Extracted data format
-The extracted data present in the JSON response against 'raw' and 'filtered' keys is another JSON object of the following forms depending upon the card type:
-## PAN response
-The extracted data in PAN is of the form:
+The extracted data present in the JSON response against 'raw' and 'filtered' keys is another JSON object of the following form:
+
 ```
 {
 'name': <extracted name of pan holder>,
 'parent': <extracted parent's name of pan holder>,
 'dob' : <extracted dob of pan holder>,
 'pan' : <extracted pan number of pan holder>
-}
-```
-
-## Aadhaar response
-THe extracted data in Aadhaar is of the form:
-```
-{
-'name':<name of aadhaar holder>,
-'gender': <gender of aadhaar holder>,
-'dob': <dob of aadhaar holder>
-'uid': <unique id of the aadhaar holder>
 }
 ```
 
