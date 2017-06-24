@@ -1,5 +1,7 @@
 # API Host
-Please get the API host IP address from Prakshep or contact <shariq@prakshep.in>
+The API is hosted at following IP: 
+
+Host IP: 54.169.130.204 
 
 Lets call this IP as 'host_ip' from now on.
 
@@ -11,17 +13,22 @@ An HTTP request with method type GET will return the HTML response (instead of J
 The form of the response to the HTTP POST request is given in the next page of documentation.
 
 # Nomenclature of API calls
-This API supports different modes having different parameters. These parameters are specified in the URL itself via clean url naming. Every API call url must be of the following form: 
+This API supports different modes having different parameters. These parameters are specified in the URL itself via clean url naming.
+
+# Aadhaar API URL
+The aadhaar API is simplistic yet very accurate. It has no hyper-parameters and thus has only one call-URL: 
+
+`http:// host_ip / aadhaar`
+
+As stated above, the image containing the aadhaar card has to be POSTed to the above URL via a multipart request. Although the uploaded image can have aadhaar card at any position and orientation, but having minimal background and horizontal orientation of card is preferred.
+
+# Naming of PAN API URLs
+Every PAN API call url is of the following form: 
+
+` http:// host_ip / pan / mode / optional_bounds` 
 
 
-` http:// host_ip / ocrapi / card_type / mode / optional_bounds` 
-
-
-where the parameters 'card_type', 'mode' and 'optional_bounds' are explained below.
-
-## card_type
-card_type can take one of two values; 'pan' or 'aadhaar'.
-It determines the type of card present in POSTed image
+where the parameters 'mode' and 'optional_bounds' are explained below.
 
 ## mode
 mode can take one of three values:
@@ -50,11 +57,17 @@ The bounds are represented as a json-array of json-arrays in string form. And th
 ` "[[x_tl, y_tl],[x_tr, y_tr],[x_br, y_br], [x_bl, y_bl]]" `
 
 # Some examples of API call urls
+* There is only one api call-url for aadhaar:
+
+`http://host_ip/aadhaar`
+
+to which image of aadhaar card has to be POSTed via a multipart request.
+
 * Suppose we have a fitted image of a pan card from which we have to extract the information. 
 To accomplish this, we will make a HTTP multipart request of method type POST to the following url: 
 
-`http://host_ip/ocrapi/pan/fit`
+`http://host_ip/pan/fit`
 
-* If we have an image of an aadhaar card in which substantial background is present, we will have to specify the coordinates of the four corners of the card. Let these be (xi,yi), i = 1,2,3,4 for the four corners with i=1 representing the top-left corner and proceeding in the clock-wise direction. The url to which image have to be POSTed will be given as: 
+* If we have an image of a pan card in which substantial background is present, we will have to specify the coordinates of the four corners of the card. Let these be (xi,yi), i = 1,2,3,4 for the four corners with i=1 representing the top-left corner and proceeding in the clock-wise direction. The url to which image have to be POSTed will be given as: 
 
-`http://host_ip/ocrapi/aadhaar/bounded/[[x1,y1],[x2,y2],[x3,y3],[x4,y4]]`
+`http://host_ip/pan/bounded/[[x1,y1],[x2,y2],[x3,y3],[x4,y4]]`
