@@ -1,5 +1,10 @@
+
+
 A HTTP POST request to any of the api call-urls returns a [JSON](http://jsonapi.org/) response. 
-The JSON response is of the following format:
+The JSON response to the aadhaar and pan APIs are different and are described in following sections:
+
+# Aadhaar Response
+Incomplete documentation.. Still in development !
 ```
 {
 'message':<status or error message here>,
