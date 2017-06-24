@@ -16,11 +16,11 @@ The form of the response to the HTTP POST request is given in the next page of d
 This API supports different modes having different parameters. These parameters are specified in the URL itself via clean url naming.
 
 # Aadhaar API URL
-The aadhaar API is simplistic yet very accurate. It has no hyper-parameters and thus has only one call-URL: 
+The aadhaar API is simplistic and in development. Results are very accurate for high resolution images but can often fail to extract any information at all for lower resolutions and blurry images. It tries to detect the barcode on the card and extract info by decoding it. Hence it is recommended to have a higly focused and sharp image with clear bar code. This API has no hyper-parameters and thus has only one call-URL: 
 
 `http:// host_ip / aadhaar`
 
-As stated above, the image containing the aadhaar card has to be POSTed to the above URL via a multipart request. Although the uploaded image can have aadhaar card at any position and orientation, but having minimal background and horizontal orientation of card is preferred.
+As stated above, the image containing the aadhaar card has to be POSTed to the above URL via a multipart request. Although the uploaded image can have aadhaar card at any position and orientation, but having minimal background and horizontal orientation of card is highly preferred.
 
 # Naming of PAN API URLs
 Every PAN API call url is of the following form: 
